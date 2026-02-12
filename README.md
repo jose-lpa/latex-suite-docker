@@ -10,7 +10,7 @@ running regular LaTeX suite tools. For example, if you wish to create a PDF docu
 `.tex` file(s), you can run this command:
 
 ```shell
-docker run --rm -i --user="$(id -u):$(id -g)" -v "$PWD":/data joselpa/latex-suite:latest \
+docker run --rm -i --user="$(id -u):$(id -g)" -v "$PWD":/data ghcr.io/jose-lpa/latex-suite:latest \
   pdflatex -interaction=nonstopmode -output-directory=<output/directory> <path/to/your/document.tex>
 ```
 
